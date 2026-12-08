@@ -156,7 +156,7 @@ curl "http://localhost:8787/__scheduled?cron=*+*+*+*+*"
 npm test
 ```
 
-Vitest runs in the Workers runtime via `@cloudflare/vitest-pool-workers`. Tests mock `fetch`, so they consume no Anthropic quota.
+Vitest runs in the Workers runtime via `@cloudflare/vitest-plugin`. Tests mock `fetch`, so they consume no Anthropic quota.
 
 ### Secret rotation
 
